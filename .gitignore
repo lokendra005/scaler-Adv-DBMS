@@ -1,0 +1,14 @@
+# Compiled binaries
+lab1/file_io
+lab5/rbtree
+lab6/btree
+
+# Build artifacts
+*.o
+*.out
+
+# SQLite DB files (we want to keep students.db in main)
+lab4/*.db
+
+# macOS
+.DS_Store
