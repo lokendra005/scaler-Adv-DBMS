@@ -1,0 +1,6 @@
+Hello, this is the initial content of file.txt.
+This file is used to demonstrate Linux system calls for file I/O.
+Line 3: Reading this file with open() and read() system calls.
+Line 4: After reading, data will be appended using O_APPEND mode.
+Line 5: System calls bypass standard library and interact with the OS kernel directly.
+[APPENDED] This line was added using the write() system call with O_APPEND flag — no existing data was overwritten.
